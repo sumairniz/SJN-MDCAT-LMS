@@ -199,3 +199,35 @@ This supersedes the earlier pending alternatives in Sections 2, 6 and 9.1. The p
 - **Student LMS:** OUT OF SCOPE; no student-facing code, database/schema, Edge Functions, authentication, attempts, Test History, Results, Review, Retake, Analytics or Mistake Diary changes.
 - **Production merge/release:** NOT AUTHORIZED.
 
+
+## 11. Additional owner decisions — 28 November 2026
+
+The owner explicitly settled the three remaining design choices below. These are owner decisions, not AI recommendations.
+
+### 11.1 Studio opening behavior — FINALIZED / OWNER-DECIDED
+
+Question Content Studio opens to the lightweight **Overview** by default, not directly to Content mode. The Overview retains destination cards for Question Banks, Courses & Sessions and Full-Length Past Papers, plus the compact My Work Board summary. Do not add duplicate Quick Actions.
+
+This settles the previously pending default-entry choice in the source reconciliation document. Keep the distinction between the general Studio opening state and the already approved permission/role-specific landing behavior for review-authorized staff. Authors without review permission use Content mode after entering the relevant workspace. Effective permissions remain authoritative.
+
+### 11.2 My Drafts without destination context — FINALIZED / OWNER-DECIDED
+
+When My Drafts is opened without a selected destination, default to **This destination**, not **All my destinations**. The interface must first establish a destination context. If no destination is inherited, show a clear destination-selection/empty state and require selection before showing a destination-scoped list.
+
+Preserve the approved scope switch **This destination | All my destinations** where permitted. It filters the view only; it never changes the actual destination, ownership, identity or permissions of a draft. Opening a draft restores its true destination. This settles the previously open entry behavior described in Sections 3 and 9.2.
+
+### 11.3 Image and Formula controls — disabled, not hidden — FINALIZED / OWNER-DECIDED
+
+Show Image and Formula controls in the editor as visibly **disabled/unavailable**, with concise explanatory text that student-side rendering is not yet supported. Do not make these controls active and do not hide them in the primary corrected visual design.
+
+Keep them disabled until student-side rendering is separately approved, implemented and verified. This selects the disabled option from the already approved safe alternatives in Sections 4 and 9.3. It does not authorize any Student LMS change.
+
+### 11.4 Consistency and approval boundary
+
+All three decisions are consistent with the previously approved V4 architecture:
+- Overview was already a required lightweight landing screen; the default opening behavior was the unresolved part.
+- Destination-scoped My Drafts and the two-scope filter were already approved; this decision resolves the previously unspecified no-destination entry.
+- Disabled Image/Formula controls were already an approved safe option; the owner has now selected disabled rather than hidden.
+
+These decisions update the written design specification only. **The complete corrected visual design remains pending owner review, and implementation is not authorized by this addendum.** No code, database, backend, Vercel, deployment, merge, production or Student LMS changes are authorized.
+
