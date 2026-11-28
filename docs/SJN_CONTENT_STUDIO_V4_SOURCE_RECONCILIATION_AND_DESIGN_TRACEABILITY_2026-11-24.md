@@ -271,3 +271,33 @@ No final design approval request should be issued until each row below is either
 ## 10. Next Chat / next action
 
 Prepare and present the complete corrected SJN-specific visual design directly in the conversation for owner review. It must follow Section 6 and pass the traceability matrix in Section 7. Include the existing Management Panel shell and the Studio-only Content/Workflow switch in the exact header row beside Auto / Dark / Light. Do not implement or change code while the owner is reviewing the design. After the owner approves the complete design, record that approval distinctly; implementation still follows the explicit scope/approval gates in the Master Record.
+
+
+## 11. Owner decisions resolving remaining design questions — 28 November 2026
+
+The owner explicitly resolved the three pending choices. Update all visual mockups, screen states and traceability rows accordingly.
+
+### 11.1 Studio landing state — FINALIZED / OWNER-DECIDED
+
+Default opening state is the lightweight **Studio Overview**, not direct Content mode. Show the three destination cards (Question Banks; Courses & Sessions; Full-Length Past Papers) and compact My Work Board summary. No duplicate Quick Actions. Preserve the distinct role/permission-based landing rules for review-authorized members and authors without review permission; do not use the default opening decision to bypass permissions.
+
+### 11.2 My Drafts opened without destination context — FINALIZED / OWNER-DECIDED
+
+Default scope is **This destination**. If no destination context is inherited, show a destination-selection/empty state and require the user to select a destination before listing its drafts. Do not silently show **All my destinations** as the default. Retain **This destination | All my destinations** as a view-only scope switch where permitted. Draft ownership, destination, identity and permissions never change as a result of filtering; opening a draft restores its true destination.
+
+### 11.3 Image and Formula controls — disabled — FINALIZED / OWNER-DECIDED
+
+Show both controls visibly disabled with a concise explanation that student-side rendering is not yet supported. Do not hide them in the primary design and do not make them usable. Disabled state remains until student-side rendering is separately approved, implemented and verified. No Student LMS implementation is authorized.
+
+### 11.4 Traceability updates
+
+The following prior pending items are now resolved:
+- Section 3.5 **Studio landing state**: default is Overview.
+- Section 8 item 1 **Studio default entry**: resolved as Overview.
+- Owner Review Corrections Section 3 / 9.2 **My Drafts no-destination entry**: resolved as destination-scoped, with destination selection required if none is inherited.
+- Owner Review Corrections Section 4 / 9.3 **Image/Formula visual state**: resolved as disabled, not hidden.
+
+All other technical unknowns and genuine open items remain open, including shared-question copy/version mechanics, release/versioning, academic-review policy reconciliation, media rendering implementation, import reversal feasibility, exact Save Question lifecycle and full browser/responsive visual QA.
+
+**Design status:** Written decisions are now reconciled; the complete corrected visual design is still pending owner review. **Implementation status: NOT AUTHORIZED.** No application code or infrastructure changes are permitted by these decisions.
+
